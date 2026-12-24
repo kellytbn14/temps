@@ -1,2 +1,1 @@
-git grep -n -i -E "authorized|autoris|autorizad|ask ?hr|helpTitle|helpContent|header\.help|meScotiaBankURL" -- . ":!package-lock.json"
-git grep -n "ME_AT_SCOTIA" -- environments
+git grep -n -i -E "not authorized|ask ?hr|autoris|autorizad|sapjam"
