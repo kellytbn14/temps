@@ -1,1 +1,2 @@
-git grep -n -i -E "not authorized|ask ?hr|autoris|autorizad|sapjam"
+git grep -n -i -E "help|mailto|https?://|@scotiabank|401|403" -- src static/languages
+git ls-files static/images
